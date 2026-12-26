@@ -2,3 +2,5 @@ __pycache__/
 work/
 .env
 .streamlit/secrets.toml
+
+.venv/
