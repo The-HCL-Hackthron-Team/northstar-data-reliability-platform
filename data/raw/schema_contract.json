@@ -1,0 +1,15 @@
+{
+  "columns": {
+    "order_id": "str",
+    "customer_id": "str",
+    "product_id": "str",
+    "order_date": "str",
+    "quantity": "int",
+    "unit_price": "int",
+    "discount": "float",
+    "source_system": "str"
+  },
+  "aliases": {
+    "price": "unit_price"
+  }
+}

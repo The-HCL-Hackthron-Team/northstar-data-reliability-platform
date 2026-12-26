@@ -1,0 +1,14 @@
+{
+  "source_paths": "data/raw",
+  "watermark": "2026-12-24",
+  "quarantine_threshold": 0.02,
+  "stop_threshold": 0.1,
+  "retry_limit": 2,
+  "allowed_recovery_operations": [
+    "staging_replay",
+    "dedupe_staging",
+    "backfill_temp",
+    "quarantine_rows",
+    "map_columns"
+  ]
+}

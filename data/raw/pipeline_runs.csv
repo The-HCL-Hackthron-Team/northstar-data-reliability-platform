@@ -1,0 +1,7 @@
+run_id,pipeline_name,start_time,end_time,status,source_count,processed_count,rejected_count,loaded_count
+RUN001,partial_load,2026-12-25 01:00:00,2026-12-25 01:05:00,FAILED,500,500,0,320
+RUN002,duplicate_retry,2026-12-25 02:00:00,2026-12-25 02:05:00,SUCCESS,500,500,0,1000
+RUN003,payment_recon,2026-12-25 03:00:00,2026-12-25 03:05:00,WARNING,500,500,0,500
+RUN004,schema_drift,2026-12-25 04:00:00,2026-12-25 04:05:00,FAILED,100,0,0,0
+RUN005,late_data,2026-12-25 05:00:00,2026-12-25 05:05:00,WARNING,100,100,0,75
+RUN006,dq_breach,2026-12-25 06:00:00,2026-12-25 06:05:00,SUCCESS,500,500,0,500

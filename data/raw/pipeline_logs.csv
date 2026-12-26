@@ -1,0 +1,7 @@
+timestamp,run_id,stage,severity,error_code,message
+2026-12-25 01:04:00,RUN001,load,ERROR,E_LOAD_TIMEOUT,Connection lost after 320 of 500 rows committed
+2026-12-25 02:04:00,RUN002,load,WARN,W_RETRY,Timeout: batch B-1225 retried and committed again
+2026-12-25 03:04:00,RUN003,reconcile,WARN,W_RECON,Paid order totals differ from payment totals
+2026-12-25 04:04:00,RUN004,ingest,ERROR,E_SCHEMA,Column unit_price not found in source
+2026-12-25 05:04:00,RUN005,incremental,WARN,W_WATERMARK,Event dates older than watermark 2026-12-24
+2026-12-25 06:04:00,RUN006,validate,WARN,W_DQ,"Failed rows above threshold, job still marked success"

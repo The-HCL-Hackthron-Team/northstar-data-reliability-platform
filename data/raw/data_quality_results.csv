@@ -1,0 +1,2 @@
+run_id,rule_name,checked_count,failed_count,status
+RUN006,valid_order_rows,500,40,FAIL

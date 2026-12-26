@@ -1,0 +1,7 @@
+run_id,task_id,task_name,task_status,duration_seconds,rows_read,rows_written
+RUN001,RUN001-T1,load,FAILED,300,500,320
+RUN002,RUN002-T1,load,SUCCESS,300,500,1000
+RUN003,RUN003-T1,reconcile,SUCCESS,300,500,500
+RUN004,RUN004-T1,ingest,FAILED,300,100,0
+RUN005,RUN005-T1,incremental,SUCCESS,300,100,75
+RUN006,RUN006-T1,validate,SUCCESS,300,500,500
